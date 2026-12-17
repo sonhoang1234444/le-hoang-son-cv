@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Hoang Son — CV</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      height: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 20px;
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .title-group h1 {
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .title-group p {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      color: var(--text);
+      background-color: transparent;
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(255, 255, 255, 0.06);
+    }
+
+    .btn-primary {
+      color: #082f49;
+      background-color: var(--accent);
+      border: 1px solid var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      min-height: 0;
+    }
+
+    object.pdf-viewer {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    .fallback {
+      margin: auto;
+      max-width: 420px;
+      padding: 32px 24px;
+      text-align: center;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .fallback h2 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .fallback p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .fallback .actions {
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="title-group">
+      <h1>Le Hoang Son — Curriculum Vitae</h1>
+      <p>Le-Hoang-Son-CV.vn.pdf</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-secondary" href="./Le-Hoang-Son-CV.vn.pdf" target="_blank" rel="noopener noreferrer">
+        Mở tab mới
+      </a>
+      <a class="btn btn-primary" href="./Le-Hoang-Son-CV.vn.pdf" download="Le-Hoang-Son-CV.vn.pdf">
+        Tải CV (PDF)
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <object class="pdf-viewer" data="./Le-Hoang-Son-CV.vn.pdf#view=FitH" type="application/pdf">
+      <div class="fallback">
+        <h2>Không thể hiển thị PDF trực tiếp</h2>
+        <p>Trình duyệt của bạn không hỗ trợ xem PDF nhúng sẵn. Bạn có thể mở trực tiếp hoặc tải file về máy.</p>
+        <div class="actions">
+          <a class="btn btn-secondary" href="./Le-Hoang-Son-CV.vn.pdf" target="_blank" rel="noopener noreferrer">
+            Mở PDF
+          </a>
+          <a class="btn btn-primary" href="./Le-Hoang-Son-CV.vn.pdf" download="Le-Hoang-Son-CV.vn.pdf">
+            Tải CV (PDF)
+          </a>
+        </div>
+      </div>
+    </object>
+  </main>
+</body>
+</html>
